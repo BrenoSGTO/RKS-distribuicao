@@ -84,14 +84,14 @@
       "published_at": "2026-11-04T17:33:29Z"
     },
     "rks-distribuidor-telas": {
-      "version": "1.3.0",
-      "url": "https://github.com/BrenoSGTO/RKS-distribuicao/releases/download/rks-distribuidor-telas-v1.3.0/rks-distribuidor-telas-1.3.0-windows-x64.zip",
-      "sha256": "04ef66205042f1dbddac05e7406e71208b1782366c25dc09331d5abfc41078a5",
-      "size": 47427387,
+      "version": "1.3.2",
+      "url": "https://github.com/BrenoSGTO/RKS-distribuicao/releases/download/rks-distribuidor-telas-v1.3.2/rks-distribuidor-telas-1.3.2-windows-x64.zip",
+      "sha256": "edd46cf6148fa42a7af0f46a14aee0122b629b91c7225e646c6c782e89cd859d",
+      "size": 47436399,
       "entrypoint": "CorteDeTelas.exe",
       "name": "Corte de Telas RKS",
-      "notes": "- **Limitar Esquemas de Corte** considera a demanda total de vários pavimentos. O modo avisa quando o limite é inviável e bloqueia a edição manual, incluindo o uso de **Igualar Trasp.** enquanto estiver ativo.\n- **Igualar Trasp.** ajusta os traspasses de uma faixa pela média ou por um valor fixo em centímetros, mantendo a tela âncora na posição original.\n- A importação de seleção via COM prioriza a instância em execução do ZWCAD 2020 ou 2024.\n- O campo **Autor** aparece no carimbo SELO_NOVO e no Excel. A prévia oculta a fórmula DIESEL. A exportação DWG distingue vazios e reentrâncias com hachuras cinzas na camada DT-HACHURA. A distribuição permite ignorar reentrâncias.\n- **Mover (M)** usa entrada dinâmica e encaixes nas bordas úteis, inclusive em escadas e elevadores. A interface alerta quando há mais de três telas sobrepostas e reúne os comandos em uma barra Ferramentas compacta. A apresentação usa **AÇO A COMPRAR** e escala **1/50**.",
-      "published_at": "2026-11-30T18:01:16Z"
+      "notes": "- Textos centralizados nos esquemas de corte do DWG, com quebra automática em MTEXT quando o texto ultrapassa uma linha.\n- Unidades **kg** e **kg/peça** em minúsculas nas tabelas do DWG.\n- Designações **Positiva** (P1, P2…) e **Negativa** (N1, N2…) aplicadas à planta, aos esquemas de corte, às tabelas no DWG, na interface e no Excel, e ao título automático.\n- No fluxo **Enter + Enter**, o primeiro Enter encerra o comando ou a seleção e o segundo repete o último comando.\n- Inclui a correção de importação DWG da 1.3.1. A leitura prioriza o conversor integrado e usa o ZWCAD quando necessário.",
+      "published_at": "2026-12-01T11:35:07Z"
     },
     "markitdown-rust-gui": {
       "version": "1.0.0",
