@@ -84,14 +84,14 @@
       "published_at": "2026-11-04T17:33:29Z"
     },
     "rks-distribuidor-telas": {
-      "version": "1.3.2",
-      "url": "https://github.com/BrenoSGTO/RKS-distribuicao/releases/download/rks-distribuidor-telas-v1.3.2/rks-distribuidor-telas-1.3.2-windows-x64.zip",
-      "sha256": "edd46cf6148fa42a7af0f46a14aee0122b629b91c7225e646c6c782e89cd859d",
-      "size": 47436399,
+      "version": "1.3.3",
+      "url": "https://github.com/BrenoSGTO/RKS-distribuicao/releases/download/rks-distribuidor-telas-v1.3.3/rks-distribuidor-telas-1.3.3-windows-x64.zip",
+      "sha256": "165d407f7ae7f8e71d3196e9e74b73969860a31efac4232eccf41b2d51d80f14",
+      "size": 50094457,
       "entrypoint": "CorteDeTelas.exe",
       "name": "Corte de Telas RKS",
-      "notes": "- Textos centralizados nos esquemas de corte do DWG, com quebra automática em MTEXT quando o texto ultrapassa uma linha.\n- Unidades **kg** e **kg/peça** em minúsculas nas tabelas do DWG.\n- Designações **Positiva** (P1, P2…) e **Negativa** (N1, N2…) aplicadas à planta, aos esquemas de corte, às tabelas no DWG, na interface e no Excel, e ao título automático.\n- No fluxo **Enter + Enter**, o primeiro Enter encerra o comando ou a seleção e o segundo repete o último comando.\n- Inclui a correção de importação DWG da 1.3.1. A leitura prioriza o conversor integrado e usa o ZWCAD quando necessário.",
-      "published_at": "2026-12-01T11:35:07Z"
+      "notes": "- A janela de Ajuda (F1) reúne ferramentas, parâmetros e atalhos com busca e filtros por categoria.\n- A barra de ferramentas usa ícones CAD adaptados aos temas claro e escuro, e os painéis laterais podem ser redimensionados com arraste mais fluido.\n- O resumo abaixo de Propriedades mostra aproveitamento do corte, área efetiva da laje, volume de concreto e aço por m³ de concreto.\n- A exportação DXF e DWG corrige o posicionamento da escala na legenda do bloco `TÍTULO`.",
+      "published_at": "2026-12-01T13:00:06Z"
     },
     "markitdown-rust-gui": {
       "version": "1.0.0",
