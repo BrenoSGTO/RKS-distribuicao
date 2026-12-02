@@ -54,14 +54,14 @@
       "published_at": "2026-11-24T18:05:30Z"
     },
     "launcher": {
-      "version": "1.7.0",
-      "url": "https://github.com/BrenoSGTO/RKS-distribuicao/releases/download/suite-v1.7.0/launcher-1.7.0-windows-x64.zip",
-      "sha256": "3faa8ab36ffd00d98726dab5ce4507f18d126c0d0a00333a9fd40ac2cc056ccb",
-      "size": 47975952,
+      "version": "1.7.1",
+      "url": "https://github.com/BrenoSGTO/RKS-distribuicao/releases/download/suite-v1.7.1/launcher-1.7.1-windows-x64.zip",
+      "sha256": "12f9c99846162f0dff1287f86c5c16cc2a85e3ec17a185612c458b40c005dfdd",
+      "size": 47980758,
       "entrypoint": "RKS-Launcher.exe",
       "name": "RKS Launcher",
-      "notes": "Inclui a Calculadora de As para calcular área de aço por metro e espaçamento por bitola. Preserva instalações e dados, e mantém a atualização disponível para versões anteriores do launcher.",
-      "published_at": "2026-11-23T12:57:47Z"
+      "notes": "O botão **Suporte RKS** abre o chat de suporte no navegador padrão. Ele fica no cabeçalho, ao lado de **Configurações**.\n\nA TI configura a URL HTTPS interna do chat em `%LOCALAPPDATA%\\RKS\\Suite\\support.json`, no campo `url`. O acesso depende de o serviço estar disponível na rede ou VPN da empresa. Para testar na máquina que hospeda o chat, use `http://127.0.0.1:8787/`.\n\nAtualize pelo botão **Verificar atualizações → Atualizar e reiniciar**.",
+      "published_at": "2026-12-02T18:47:27Z"
     },
     "rks-pilares": {
       "version": "1.0.6",
