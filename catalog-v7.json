@@ -114,14 +114,14 @@
       "published_at": "2026-11-23T14:25:30Z"
     },
     "rks-separador-de-pranchas": {
-      "version": "1.0.0",
-      "url": "https://github.com/BrenoSGTO/RKS-distribuicao/releases/download/suite-v1.8.0/rks-separador-de-pranchas-1.0.0-windows-x64.zip",
-      "sha256": "e48d47b81107d0ddf721383857e54d7eb62ac5783b459680181cba6f6c49af89",
-      "size": 1817991,
+      "version": "1.1.0",
+      "url": "https://github.com/BrenoSGTO/RKS-distribuicao/releases/download/rks-separador-de-pranchas-v1.1.0/rks-separador-de-pranchas-1.1.0-windows-x64.zip",
+      "sha256": "fcff8b1c6f607e61a0f7bbe016cddc7da713df6353f3dcb399934e83a4eb8cdc",
+      "size": 1827900,
       "entrypoint": "RKS.SeparadorDePranchas.exe",
-      "notes": "Primeira distribuição do RKS Separador de Pranchas. Revise as miniaturas dos frames RKS em um DWG, configure nomes e selos e gere as pranchas selecionadas em arquivos independentes. A geração preserva o desenho de origem e os arquivos já existentes na pasta de saída.\n\nRequer Windows x64, .NET Framework 4.8 e ZWCAD 2020 x64 licenciado com suporte a .NET. Configure no ZWCAD o `DWG To PDF.pc5` com os papéis RKS, o `ZWCAD Virtual PNG Plotter.pc5`, a tabela `rks_concreto.ctb` e a fonte `romans.shx`. O formato A4 também pode usar `Microsoft Print to PDF`.",
+      "notes": "# RKS Separador de Pranchas 1.1.0\n\n- Preenche o número do desenho e a revisão com campos DIESEL e o arquivo com o campo nativo Filename, conforme o ARRUMARSELO. A prévia acompanha o nome proposto e permite ajustar o recorte do número.\n- Mostra os textos dos blocos TÍTULO na camada FO-Titulo para preencher o objeto de cada prancha. O campo aceita um texto próprio.\n- Inclui janela de diagnóstico com log copiável e corrige a leitura de registros sem geometria e textos vazios no Model.\n\nRequer Windows x64, .NET Framework 4.8 e ZWCAD 2020 x64 licenciado com suporte a .NET. Configure o plotter DWG To PDF.pc5 com os papéis RKS, o ZWCAD Virtual PNG Plotter.pc5, a tabela rks_concreto.ctb e a fonte romans.shx. Para A4, também aceita Microsoft Print to PDF.\n\nCódigo de origem em `999181d`. Feche o Separador e use **Verificar atualizações → Atualizar** no RKS Launcher 1.8.0 ou superior.",
       "name": "RKS Separador de Pranchas",
-      "published_at": "2026-12-16T16:29:18Z"
+      "published_at": "2026-12-16T18:15:03Z"
     }
   }
 }
