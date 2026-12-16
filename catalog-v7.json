@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "platform": "windows-x64",
+  "minimum_launcher": "1.8.0",
+  "packages": {
+    "ftool-melhorado": {
+      "version": "1.0.4",
+      "url": "https://github.com/BrenoSGTO/RKS-distribuicao/releases/download/ftool-melhorado-v1.0.4/ftool-melhorado-1.0.4-windows-x64.zip",
+      "sha256": "5a4c6da3ece5e24dd40084cc697a6fa323301045ad3f19e820c8bcdab0f2e540",
+      "size": 14670626,
+      "entrypoint": "RKS Modelador Plano.exe",
+      "name": "RKS Modelador Plano",
+      "notes": "# RKS Modelador Plano 1.0.4\n\nAtualiza a distribuição para o commit `3e1a63c`.\n\n- Aplica os ícones do kit RKS ao executável e à janela do aplicativo.\n- Inclui os pictogramas e recursos de interface implementados no projeto.\n- Preserva os projetos, os perfis e os identificadores existentes.\n\nFeche o aplicativo e use **Verificar atualizações → Atualizar** no launcher.\n\nA publicação confere compilação, instalação, integridade e os bytes de cada imagem ICO incorporada ao executável, sem repetir os testes completos do desenvolvimento.\n",
+      "published_at": "2026-11-04T17:32:05Z"
+    },
+    "rks-vigas-lajes": {
+      "version": "1.0.5",
+      "url": "https://github.com/BrenoSGTO/RKS-distribuicao/releases/download/rks-vigas-lajes-v1.0.5/rks-vigas-lajes-1.0.5-windows-x64.zip",
+      "sha256": "abbd91edaa4f160675f8492d3031d47cef872d4532bb374cd3cceb79a1a6e6ce",
+      "size": 21333841,
+      "entrypoint": "RKS-Vigas-Lajes.exe",
+      "name": "RKS Vigas e Lajes",
+      "notes": "﻿RKS Vigas e Lajes 1.0.5\n\nInclui a aba Área → espaçamento, que converte a área de aço em cm²/m para espaçamentos por bitola, com arredondamento para baixo em 0,1 cm. A consulta é geométrica e não verifica limites de detalhamento.\n\nCódigo de origem: 635823672a19ad361262f5421a7ec85e20830bf1.\n",
+      "published_at": "2026-11-13T20:37:53Z"
+    },
+    "rks-vigas-metalicas": {
+      "version": "1.0.2",
+      "url": "https://github.com/BrenoSGTO/RKS-distribuicao/releases/download/rks-vigas-metalicas-v1.0.2/rks-vigas-metalicas-1.0.2-windows-x64.zip",
+      "sha256": "6495c0ab3e3f3fe93bba3d4c80a4d1f3064b7f3e94d5ca32597b8f8e5beafb6f",
+      "size": 20290601,
+      "entrypoint": "RKS-Vigas-Metalicas.exe",
+      "name": "RKS Vigas Metálicas",
+      "notes": "# RKS Vigas Metálicas 1.0.2\n\nAtualiza a distribuição para o commit `d063c82`.\n\n- Aplica os ícones do kit RKS ao executável e à janela do aplicativo.\n- Inclui os pictogramas e recursos de interface implementados no projeto.\n- Preserva os projetos, os perfis e os identificadores existentes.\n\nFeche o aplicativo e use **Verificar atualizações → Atualizar** no launcher.\n\nA publicação confere compilação, instalação, integridade e os bytes de cada imagem ICO incorporada ao executável, sem repetir os testes completos do desenvolvimento.\n",
+      "published_at": "2026-11-04T17:32:40Z"
+    },
+    "plotador-de-pastas": {
+      "version": "1.0.5",
+      "url": "https://github.com/BrenoSGTO/RKS-distribuicao/releases/download/plotador-de-pastas-v1.0.5/plotador-de-pastas-1.0.5-windows-x64.zip",
+      "sha256": "a2caa1a947b1def5d52a6c8804bb18920281a4ea4f3e4e19567987050c4e8c27",
+      "size": 19490412,
+      "entrypoint": "Gerador_PDF_CAD_RKS.exe",
+      "name": "RKS | Plotagem de pastas",
+      "notes": "# RKS | Plotagem de pastas 1.0.5\n\nDistribui a versão interna 2026.11.18.1, do commit `b200280`.\n\n- Corrige a pasta de instalação dos estilos CTB no AutoCAD e atualiza a lista de dispositivos antes de selecionar o driver PC3.\n- Verifica se o CTB selecionado está disponível no perfil ativo do AutoCAD ou ZWCAD antes de iniciar a plotagem. Se o estilo estiver ausente, o aplicativo orienta como instalá-lo.\n- Preserva as configurações de diálogo do CAD ao abrir desenhos em lote. A recuperação da sessão também tenta reativar os diálogos de arquivos e comandos.\n\nFeche o aplicativo e use **Verificar atualizações → Atualizar** no RKS Launcher.\n",
+      "published_at": "2026-11-18T12:23:52Z"
+    },
+    "gerenciador-de-arquivos-rks": {
+      "version": "1.0.8",
+      "url": "https://github.com/BrenoSGTO/RKS-distribuicao/releases/download/gerenciador-de-arquivos-rks-v1.0.8/gerenciador-de-arquivos-rks-1.0.8-windows-x64.zip",
+      "sha256": "400fd9738358186a40c82bc86fcb3948bd746a5be29d696be5b0a7440dde86bc",
+      "size": 158855914,
+      "entrypoint": "Gerenciador de Arquivos RKS.exe",
+      "name": "Gerenciador de Arquivos RKS",
+      "notes": "# Gerenciador de Arquivos RKS 1.0.8\n\nClique com o botão direito em um arquivo e escolha **Abrir com…** para selecionar o aplicativo no Windows.\n\nInclui o commit `3afe0c1` do Gerenciador de Arquivos RKS.\n",
+      "published_at": "2026-11-24T18:05:30Z"
+    },
+    "launcher": {
+      "version": "1.8.0",
+      "url": "https://github.com/BrenoSGTO/RKS-distribuicao/releases/download/suite-v1.8.0/launcher-1.8.0-windows-x64.zip",
+      "sha256": "1be8822a3a1f90aa64284a23825afe5776b59980382a5b890e5212ddc2e23ae9",
+      "size": 48028034,
+      "entrypoint": "RKS-Launcher.exe",
+      "name": "RKS Launcher",
+      "notes": "Inclui o RKS Separador de Pranchas para revisar e gerar DWGs em lote. O botão Suporte RKS continua no cabeçalho. A atualização preserva os aplicativos e os dados existentes.",
+      "published_at": "2026-12-16T16:29:18Z"
+    },
+    "rks-pilares": {
+      "version": "1.0.6",
+      "url": "https://github.com/BrenoSGTO/RKS-distribuicao/releases/download/rks-pilares-v1.0.6/rks-pilares-1.0.6-windows-x64.zip",
+      "sha256": "f03be85dad9a31eed678b994208fc9ab7b891f1cb879c322f30be03ecefb277e",
+      "size": 158764920,
+      "entrypoint": "Calculadora de pilares.exe",
+      "name": "Calculadora de pilares",
+      "notes": "﻿Adiciona compatibilidade de entrada PCalc e modos legados de cálculo de pilares. Preserva os projetos e as configurações existentes.\n",
+      "published_at": "2026-11-10T15:08:34Z"
+    },
+    "rks-vigas-alvenaria": {
+      "version": "1.0.1",
+      "url": "https://github.com/BrenoSGTO/RKS-distribuicao/releases/download/rks-vigas-alvenaria-v1.0.1/rks-vigas-alvenaria-1.0.1-windows-x64.zip",
+      "sha256": "3b68b8e5dc2d06438fde400e03cf7492e6e28de48564a7002e5f0e64850d8a4c",
+      "size": 28286416,
+      "entrypoint": "RKS-Vigas-Alvenaria.exe",
+      "name": "RKS Vigas de alvenaria",
+      "notes": "# RKS Vigas de alvenaria 1.0.1\n\nAtualiza a distribuição para o commit `9b0a906`.\n\n- Aplica os ícones do kit RKS ao executável e à janela do aplicativo.\n- Inclui os pictogramas e recursos de interface implementados no projeto.\n- Preserva os projetos, os perfis e os identificadores existentes.\n\nFeche o aplicativo e use **Verificar atualizações → Atualizar** no launcher.\n\nA publicação confere compilação, instalação, integridade e os bytes de cada imagem ICO incorporada ao executável, sem repetir os testes completos do desenvolvimento.\n",
+      "published_at": "2026-11-04T17:33:29Z"
+    },
+    "rks-distribuidor-telas": {
+      "version": "1.3.3",
+      "url": "https://github.com/BrenoSGTO/RKS-distribuicao/releases/download/rks-distribuidor-telas-v1.3.3/rks-distribuidor-telas-1.3.3-windows-x64.zip",
+      "sha256": "165d407f7ae7f8e71d3196e9e74b73969860a31efac4232eccf41b2d51d80f14",
+      "size": 50094457,
+      "entrypoint": "CorteDeTelas.exe",
+      "name": "Corte de Telas RKS",
+      "notes": "- A janela de Ajuda (F1) reúne ferramentas, parâmetros e atalhos com busca e filtros por categoria.\n- A barra de ferramentas usa ícones CAD adaptados aos temas claro e escuro, e os painéis laterais podem ser redimensionados com arraste mais fluido.\n- O resumo abaixo de Propriedades mostra aproveitamento do corte, área efetiva da laje, volume de concreto e aço por m³ de concreto.\n- A exportação DXF e DWG corrige o posicionamento da escala na legenda do bloco `TÍTULO`.",
+      "published_at": "2026-12-01T13:00:06Z"
+    },
+    "markitdown-rust-gui": {
+      "version": "1.0.0",
+      "url": "https://github.com/BrenoSGTO/RKS-distribuicao/releases/download/markitdown-rust-gui-v1.0.0/markitdown-rust-gui-1.0.0-windows-x64.zip",
+      "sha256": "d56119b4296997dfbe602ccc7f27ca4b484d7e30c6a2ebabe1ce09e87cebc5b9",
+      "size": 205404209,
+      "entrypoint": "markitdown-rust-gui.exe",
+      "name": "RKS | Conversor de documentos",
+      "notes": "RKS | Conversor de documentos 1.0.0. Markdown, PDFium e OCR local com motor e modelos incluidos. Dispensa Python e chave de API.",
+      "published_at": "2026-11-17T16:38:32Z"
+    },
+    "calculadora-de-as": {
+      "version": "1.0.1",
+      "url": "https://github.com/BrenoSGTO/RKS-distribuicao/releases/download/calculadora-de-as-v1.0.1/calculadora-de-as-1.0.1-windows-x64.zip",
+      "sha256": "094ef018bddd05d2f5d2a3a7e4a2a2d4cbfdc77d2ba146c7961667f0866df830",
+      "size": 467125,
+      "entrypoint": "RKS.CalculadoraAs.exe",
+      "name": "Calculadora de As",
+      "notes": "Adiciona o cálculo da área de aço total (As) em cm² a partir da bitola e da quantidade de barras.\n\nCódigo de origem: c820a3f97da49caff34a4085aaec9cc160461c0b.\n",
+      "published_at": "2026-11-23T14:25:30Z"
+    },
+    "rks-separador-de-pranchas": {
+      "version": "1.0.0",
+      "url": "https://github.com/BrenoSGTO/RKS-distribuicao/releases/download/suite-v1.8.0/rks-separador-de-pranchas-1.0.0-windows-x64.zip",
+      "sha256": "e48d47b81107d0ddf721383857e54d7eb62ac5783b459680181cba6f6c49af89",
+      "size": 1817991,
+      "entrypoint": "RKS.SeparadorDePranchas.exe",
+      "notes": "Primeira distribuição do RKS Separador de Pranchas. Revise as miniaturas dos frames RKS em um DWG, configure nomes e selos e gere as pranchas selecionadas em arquivos independentes. A geração preserva o desenho de origem e os arquivos já existentes na pasta de saída.\n\nRequer Windows x64, .NET Framework 4.8 e ZWCAD 2020 x64 licenciado com suporte a .NET. Configure no ZWCAD o `DWG To PDF.pc5` com os papéis RKS, o `ZWCAD Virtual PNG Plotter.pc5`, a tabela `rks_concreto.ctb` e a fonte `romans.shx`. O formato A4 também pode usar `Microsoft Print to PDF`.",
+      "name": "RKS Separador de Pranchas",
+      "published_at": "2026-12-16T16:29:18Z"
+    }
+  }
+}
